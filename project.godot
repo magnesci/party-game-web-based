@@ -43,6 +43,12 @@ joypads/ignore_joypad_on_unfocused_application=true
 
 3d/physics_engine="Jolt Physics"
 
+[purrnet]
+
+project/public_key="pk_pub_42c7f3fc3420b696c21ca2c56d682d5469ab9451c7d5b9cac514150374f45a40"
+project/id="ccc51331-c02b-4f8b-a858-b3d6d09de883"
+project/name="party-game-web-based"
+
 [rendering]
 
 rendering_device/driver.windows="d3d12"
