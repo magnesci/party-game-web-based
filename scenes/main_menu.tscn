@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://bb1vmgjkph5ay"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_l6cm7"]
+font_size = 32
+
 [node name="MainMenu" type="Control" unique_id=1443528412]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +10,46 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1441082658]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1192803091]
+layout_mode = 2
+size_flags_horizontal = 4
+alignment = 1
+
+[node name="title" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1913756013]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Garty Pame"
+label_settings = SubResource("LabelSettings_l6cm7")
+horizontal_alignment = 1
+
+[node name="spacer" type="Control" parent="MarginContainer/VBoxContainer" unique_id=1320085426]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+
+[node name="room_input" type="LineEdit" parent="MarginContainer/VBoxContainer" unique_id=2143912937]
+layout_mode = 2
+placeholder_text = "Enter room name..."
+flat = true
+
+[node name="join_btn" type="Button" parent="MarginContainer/VBoxContainer" unique_id=117013146]
+layout_mode = 2
+text = "Join a Room"
+
+[node name="or" type="Label" parent="MarginContainer/VBoxContainer" unique_id=631838643]
+layout_mode = 2
+text = "or"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="create_btn" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1746558770]
+layout_mode = 2
+text = "Create a Room"
